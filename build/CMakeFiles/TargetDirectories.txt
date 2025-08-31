@@ -1,0 +1,3 @@
+/home/aredjil/projects/game_of_life/build/CMakeFiles/main.x.dir
+/home/aredjil/projects/game_of_life/build/CMakeFiles/edit_cache.dir
+/home/aredjil/projects/game_of_life/build/CMakeFiles/rebuild_cache.dir
